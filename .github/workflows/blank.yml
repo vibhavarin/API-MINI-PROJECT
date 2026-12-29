@@ -22,6 +22,6 @@ jobs:
 
       - name: Run Postman Collections
         run: |
-          newman run "API Mini Project 2.postman_collection.json" -e "Env-1.postman_environment.json"
+          newman run "API Mini Project 2.postman_collection.json" -e "Env-1.postman_environment.json" --env-var "token=${{ secrets.REQRES_TOKEN }}"
           newman run "Ecom API Mini Project.postman_collection.json" -e "MyENV.postman_environment.json"
 
