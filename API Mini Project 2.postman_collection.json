@@ -110,7 +110,7 @@
             "header": [
               {
                 "key": "x-api-key",
-                "value": "{{token}}"
+                "value": "{{api_key}}"
               }
             ],
             "url": {
